@@ -144,6 +144,10 @@ La chaîne est celle des fichiers `D1` → `D23` : Cauchy–Gram, Robertson, gra
 
 Les autres modules du dépôt, chacun sous le titre de son propre fichier :
 
+<details>
+<summary><b>🧭 Au-delà de la chaîne (11 lignes) — <i>Cliquer pour déplier</i></b></summary>
+<br>
+
 | Module | Titre |
 |:---|:---|
 | [D10](NavaRobertsonIndependent/Mathematics/D10_Certificate.lean) | Certificat conjoint : Fiedler, Niven, Szegő sur H_d |
@@ -158,11 +162,17 @@ Les autres modules du dépôt, chacun sous le titre de son propre fichier :
 | [D40](NavaRobertsonIndependent/Mathematics/D40_SpeedLimitUncertainty.lean), [D41](NavaRobertsonIndependent/Mathematics/D41_MandelstamTammCramerRao.lean) | La vitesse limite exclut l’incertitude minimale ; Mandelstam–Tamm et Cramér–Rao sur `T_d : P_d` |
 | [D49](NavaRobertsonIndependent/Mathematics/D49_RobertsonDeterminant.lean), [D49g](NavaRobertsonIndependent/Mathematics/D49g_RobertsonDeterminantEquality.lean) | Robertson 1934 pour plusieurs observables, et son cas d’égalité |
 
+</details>
+
 Le pont avec Physlib est [`PhyslibBridge.lean`](NavaRobertsonIndependent/Mathematics/PhyslibBridge.lean) (`robertson_schrodinger_eq_D21`).
 
 ---
 
 ## 🔬 Contributions Physlib fusionnées
+
+<details>
+<summary><b>🔬 Contributions Physlib fusionnées (12 lignes) — <i>Cliquer pour déplier</i></b></summary>
+<br>
 
 | PR Physlib | Fichier amont (`PhyslibAlpha/…`) | Énoncé formel principal | Module local |
 |:---:|:---|:---|:---:|
@@ -179,11 +189,17 @@ Le pont avec Physlib est [`PhyslibBridge.lean`](NavaRobertsonIndependent/Mathema
 | **#1756** | `TightBindingChain/VolumetricQuantum` | Angle NRS et quantum volumétrique | `D37b`, `D37e` |
 | **#1742** | `TightBindingChain/Cube` (E–F) | Déterminant de Robertson du cube | `D49c` |
 
+</details>
+
 La liste complète, chemin par chemin, est dans [lean4-commits](https://github.com/naype888-cloud/lean4-commits).
 
 ---
 
 ## 📚 Catalogue des modules Lean
+
+<details>
+<summary><b>📚 Catalogue des modules Lean (11 lignes) — <i>Cliquer pour déplier</i></b></summary>
+<br>
 
 | Module | Déclaration principale | Signification | `sorry` |
 |:---|:---|:---|:---:|
@@ -199,9 +215,15 @@ La liste complète, chemin par chemin, est dans [lean4-commits](https://github.c
 | [`D49c_RobertsonDeterminantProduct.lean`](NavaRobertsonIndependent/Mathematics/D49c_RobertsonDeterminantProduct.lean) | `robertson_det_maxCurrentCubeState_strict` | Déterminant de Robertson strict sur le cube | 0 |
 | [`Verification/Layer1_Mathematics.lean`](Verification/Layer1_Mathematics.lean) | `#print axioms` | 152 théorèmes sous `[propext, Classical.choice, Quot.sound]` | 0 |
 
+</details>
+
 ---
 
 ## 🏛️ La mosaïque
+
+<details>
+<summary><b>🏛️ La mosaïque (16 lignes) — <i>Cliquer pour déplier</i></b></summary>
+<br>
 
 | Dépôt | Objet |
 |:---|:---|
@@ -221,9 +243,15 @@ La liste complète, chemin par chemin, est dans [lean4-commits](https://github.c
 | [`13 · nrs3-rovelli-lqg`](https://github.com/naype888-cloud/nrs3-rovelli-lqg) | Gravité quantique à boucles : spectre d'aire discrète, opérateur de surface et saturation de spin |
 | [`14 · nrs3-uncertainty-cone`](https://github.com/naype888-cloud/nrs3-uncertainty-cone) | Cône de lumière futur et cercle de Minkowski : structure causale sous revêtement SL(2, ℂ) |
 | [`15 · lean4-commits`](https://github.com/naype888-cloud/lean4-commits) | 53 PRs fusionnées dans leanprover-community/physlib : catalogue de preuves formelles, `0 sorry`, ZFC |
+
+</details>
 ---
 
 ## ⏱️ Chronologie historique (1911–1945)
+
+<details>
+<summary><b>⏱️ Chronologie historique (1911–1945) (5 lignes) — <i>Cliquer pour déplier</i></b></summary>
+<br>
 
 | Année | Événement | Ici |
 |:---:|:---|:---:|
@@ -232,6 +260,8 @@ La liste complète, chemin par chemin, est dans [lean4-commits](https://github.c
 | **1929–30** | Robertson et Schrödinger : l’inégalité avec covariance | `D1`, `D2` |
 | **1934** | Robertson : le déterminant pour plusieurs observables | `D49`, `D49c` |
 | **1945–46** | Mandelstam et Tamm : la borne temps–énergie | `D41` |
+
+</details>
 
 **Antécédents et outils hors de la fenêtre.** Niven (1956), Fiedler (1973), Lean 4, Mathlib et Physlib.
 
