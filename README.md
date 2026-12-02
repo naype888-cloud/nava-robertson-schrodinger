@@ -184,7 +184,7 @@ Le pont avec Physlib est [`PhyslibBridge.lean`](NavaRobertsonIndependent/Mathema
 | **#1718** | `TightBindingChain/Saturation` | Égalité de Robertson–Schrödinger ⟺ N = 2, 3 | `D21` |
 | **#1723** | `TightBindingChain/ElementalUncertainty` | Produit des variances et défaut | `D21` |
 | **#1699**, **#1717** | `FiniteTarget/Product`, `ProductState` | Opérateurs sur une coordonnée, états produits | `D37` |
-| **#1725** | `TightBindingChain/Cube` | Le cube ouvert, axes qui commutent | `D37` |
+| **#1725** | `TightBindingChain/Cube` | Le cube fermé N-dimensionnel (équivalent topologique de la boule ou sphère fermée N-dimensionnelle), axes qui commutent | `D37` |
 | **#1986** | `TightBindingChain/Cube/AxisCommutation` | Deux observables commutent ⟺ axes différents | `D37` |
 | **#1756** | `TightBindingChain/VolumetricQuantum` | Angle NRS et quantum volumétrique | `D37b`, `D37e` |
 | **#1742** | `TightBindingChain/Cube` (E–F) | Déterminant de Robertson du cube | `D49c` |
@@ -228,11 +228,11 @@ La liste complète, chemin par chemin, est dans [lean4-commits](https://github.c
 | Dépôt | Objet |
 |:---|:---|
 | [`00 · bacqm-substrate`](https://github.com/naype888-cloud/bacqm-systems) | Substrat matériel & moteur du noyau Linux : modules de mémoire dynamiques en temps réel |
-| [**01 · nava-robertson-schrodinger**](https://github.com/naype888-cloud/nava-robertson-schrodinger) | Le canon : l'incertitude élémentaire dimensionnelle sur le cube ouvert, ℂᵈ ⊗ ℂᵈ ⊗ ℂᵈ *(ce dépôt)* |
+| [**01 · nava-robertson-schrodinger**](https://github.com/naype888-cloud/nava-robertson-schrodinger) | Le canon : l'incertitude élémentaire dimensionnelle sur le cube fermé N-dimensionnel (équivalent topologique de la boule ou sphère fermée N-dimensionnelle), ℂᵈ ⊗ ℂᵈ ⊗ ℂᵈ *(ce dépôt)* |
 | [`02 · Proper-Time-General-Relativity`](https://github.com/naype888-cloud/Proper-Time-General-Relativity) | Le temps compte les pas : τ = 1/(φ\|t\|) à quatre sites ; masse effective, équivalence, gravitation |
 | [`03 · nrs3-mandelstam-tamm-cramer-rao`](https://github.com/naype888-cloud/nrs3-mandelstam-tamm-cramer-rao) | Mandelstam–Tamm et Cramér–Rao : aucun état n'est orthogonal à lui-même avant πħ/(2ΔE) |
 | [`04 · YM-By-Perelmans-surgery-method`](https://github.com/naype888-cloud/YM-By-Perelmans-surgery-method) | Yang–Mills sur réseau : loi d'aire uniforme, matrice de transfert, défaut de fibre (`0 sorry`) |
-| [`05 · nrs3-tightbinding`](https://github.com/naype888-cloud/nrs3-tightbinding) | La chaîne de Physlib, le cube ouvert et la table périodique (H–Og), un cube 3D par élément |
+| [`05 · nrs3-tightbinding`](https://github.com/naype888-cloud/nrs3-tightbinding) | La chaîne de Physlib, le cube fermé N-dimensionnel (équivalent topologique de la boule ou sphère fermée N-dimensionnelle) et la table périodique (H–Og), un cube 3D par élément |
 | [`06 · nrs3-cristales`](https://github.com/naype888-cloud/nrs3-cristales) | Cristaux : la symétrie donne la forme de Σ et Ω, le spectre donne la taille |
 | [`07 · nrs3-completude`](https://github.com/naype888-cloud/nrs3-completude) | Complétude constructive et limites spectrales par Robertson–Fiedler–Niven–Szegő |
 | [`08 · nrs3-golab`](https://github.com/naype888-cloud/nrs3-golab) | Gołąb, les deux extrêmes : π = 3 (hexagone), 4 (carré) ; produit scalaire → π exact ; stabilité en d = 3 |
