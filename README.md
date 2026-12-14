@@ -195,6 +195,17 @@ La liste complète, chemin par chemin, est dans [lean4-commits](https://github.c
 
 ---
 
+## 🌌 Contributions TauCeti fusionnées
+
+> **Proposition (le tenseur dimensionnel de Nava–Kronecker).** La matrice d’adjacence du produit cartésien G □ H est la somme de Kronecker A(G) ⊗ I + I ⊗ A(H), et les deux facteurs commutent. Sur le cube, chaque axe porte sa paire (T_d, P_d) et l’identité sur les deux autres : seules les paires du même axe se heurtent.
+
+<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oscuro/plaque_nrs_kronecker.png"><img src="assets/claro/plaque_nrs_kronecker.png" alt="Somme de Kronecker du produit cartésien, commutation des facteurs et paires du cube par axe" width="860"></picture></div>
+
+*Module formel :* [`D37_PathGraph3D.lean`](NavaRobertsonIndependent/Mathematics/D37_PathGraph3D.lean) (`commutator_axes_xy`, `saturation_cube`, `strict_cube`).
+*Amont TauCeti, PR [#57802](https://github.com/TauCetiProject/TauCeti/pull/57802) (fusionnée par Bors le 2026-12-14) :* [`BoxProd.lean`](https://github.com/TauCetiProject/TauCeti/blob/main/TauCeti/Combinatorics/SimpleGraph/AdjMatrix/BoxProd.lean) (`SimpleGraph.adjMatrix_boxProd`), [`Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/main/TauCeti/LinearAlgebra/Matrix/Kronecker/Basic.lean) (`Matrix.commute_kronecker_one_one_kronecker`).
+
+---
+
 ## 📚 Catalogue des modules Lean
 
 <details>
@@ -242,7 +253,7 @@ La liste complète, chemin par chemin, est dans [lean4-commits](https://github.c
 | [`12 · nrs3-penrose`](https://github.com/naype888-cloud/nrs3-penrose) | Effondrement gravitationnel de Diósi–Penrose : temps de décohérence par auto-énergie |
 | [`13 · nrs3-rovelli-lqg`](https://github.com/naype888-cloud/nrs3-rovelli-lqg) | Gravité quantique à boucles : spectre d'aire discrète, opérateur de surface et saturation de spin |
 | [`14 · nrs3-uncertainty-cone`](https://github.com/naype888-cloud/nrs3-uncertainty-cone) | Cône de lumière futur et cercle de Minkowski : structure causale sous revêtement SL(2, ℂ) |
-| [`15 · lean4-commits`](https://github.com/naype888-cloud/lean4-commits) | 53 PRs fusionnées dans leanprover-community/physlib : catalogue de preuves formelles, `0 sorry`, ZFC |
+| [`15 · lean4-commits`](https://github.com/naype888-cloud/lean4-commits) | 54 PRs fusionnées dans leanprover-community/physlib et 8 dans TauCetiProject/TauCeti : catalogue de preuves formelles, `0 sorry`, ZFC |
 
 </details>
 ---
